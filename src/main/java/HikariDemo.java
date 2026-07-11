@@ -8,7 +8,7 @@ public class HikariDemo {
     public static void main(String[] args) {
         // 1. 配置连接池
         HikariConfig config = new HikariConfig();
-        config.setJdbcUrl("jdbc:mysql://localhost:3306/java_demo?useSSL=false&serverTimezone=UTC");
+        config.setJdbcUrl("jdbc:mysql://localhost:3306/java_demo?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true");
         config.setUsername("root");
         config.setPassword("fx2105094975");
         config.setMaximumPoolSize(10);          // 最大连接数
